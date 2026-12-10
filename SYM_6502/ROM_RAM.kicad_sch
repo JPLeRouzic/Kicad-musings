@@ -1905,9 +1905,9 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "000x => 0/1"
+	(text "000x => 0000/1000"
 		(exclude_from_sim no)
-		(at 100.076 113.538 0)
+		(at 98.552 114.046 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1915,9 +1915,9 @@
 		)
 		(uuid "27ffa2ad-a658-47b2-b1fc-89f8201ac286")
 	)
-	(text "111x => E/F"
+	(text "111x => E000/FFFF"
 		(exclude_from_sim no)
-		(at 101.092 131.572 0)
+		(at 98.552 131.826 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1927,7 +1927,7 @@
 	)
 	(text "1001 => 9000/9FFF => Supermon extension"
 		(exclude_from_sim no)
-		(at 169.164 67.818 0)
+		(at 162.814 64.77 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1935,9 +1935,39 @@
 		)
 		(uuid "3ec8a71d-da19-4383-a9b4-dfe3cf98a5fc")
 	)
+	(text "RAM extension #1"
+		(exclude_from_sim no)
+		(at 219.964 26.67 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "44c724a4-8b61-4a5f-87aa-056f8d22ec22")
+	)
+	(text "32K RAM\n0x0000 -> 0x7FFF"
+		(exclude_from_sim no)
+		(at 47.244 25.654 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "7c2e2e08-4f70-43a2-9fc9-039d33a13781")
+	)
+	(text "RAM extension #2"
+		(exclude_from_sim no)
+		(at 222.758 104.394 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "93cc12b8-e48e-4a0e-843a-7a3947a9b59a")
+	)
 	(text "011x => 6/7"
 		(exclude_from_sim no)
-		(at 100.584 121.412 0)
+		(at 95.25 121.666 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1945,9 +1975,9 @@
 		)
 		(uuid "d4715190-0936-43ac-832a-774273259a0e")
 	)
-	(text "100x => 8/9"
+	(text "100x => 8/9, Supermon * ext."
 		(exclude_from_sim no)
-		(at 100.584 123.698 0)
+		(at 117.348 123.698 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1955,13 +1985,14 @@
 		)
 		(uuid "e3e44068-f0dc-4065-ab43-b75e9c9c6e97")
 	)
-	(text "1000 => 8000/8FFF => Supermon"
+	(text "ROM\n1000 => 8000/8FFF => Supermon"
 		(exclude_from_sim no)
-		(at 164.338 65.278 0)
+		(at 140.208 61.214 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
+			(justify left)
 		)
 		(uuid "e95d0905-6e35-4494-bcf4-ca0abaf530d6")
 	)
@@ -7607,7 +7638,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bbc60844-320f-426b-87f1-0e40d7135f0c")
-		(property "Reference" "U7"
+		(property "Reference" "U11"
 			(at 78.3433 106.68 0)
 			(effects
 				(font
@@ -7703,7 +7734,7 @@
 		(instances
 			(project ""
 				(path "/12882ae0-ee92-4cfd-99ea-b49ca74b2a9a/f7710d81-af9f-4e8c-af8b-c7b1c98926f0"
-					(reference "U7")
+					(reference "U11")
 					(unit 1)
 				)
 			)

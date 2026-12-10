@@ -5,10 +5,7 @@
 	(uuid "b3eb0f02-4a32-4c37-8553-b551d00d31f6")
 	(paper "A4")
 	(lib_symbols
-		(symbol "74xx:74LS06N"
-			(pin_names
-				(offset 1.016)
-			)
+		(symbol "74xx:74LS04"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -20,7 +17,7 @@
 					)
 				)
 			)
-			(property "Value" "74LS06N"
+			(property "Value" "74LS04"
 				(at 0 -1.27 0)
 				(effects
 					(font
@@ -37,7 +34,7 @@
 					(hide yes)
 				)
 			)
-			(property "Datasheet" "http://www.ti.com/lit/gpn/sn74LS06N"
+			(property "Datasheet" "http://www.ti.com/lit/gpn/sn74LS04"
 				(at 0 0 0)
 				(effects
 					(font
@@ -46,7 +43,7 @@
 					(hide yes)
 				)
 			)
-			(property "Description" "Inverter Open Collect"
+			(property "Description" "Hex Inverter"
 				(at 0 0 0)
 				(effects
 					(font
@@ -63,7 +60,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "TTL not inv OpenCol"
+			(property "ki_keywords" "TTL not inv"
 				(at 0 0 0)
 				(effects
 					(font
@@ -72,7 +69,7 @@
 					(hide yes)
 				)
 			)
-			(property "ki_fp_filters" "DIP*W7.62mm*"
+			(property "ki_fp_filters" "DIP*W7.62mm* SSOP?14* TSSOP?14*"
 				(at 0 0 0)
 				(effects
 					(font
@@ -81,7 +78,7 @@
 					(hide yes)
 				)
 			)
-			(symbol "74LS06N_1_0"
+			(symbol "74LS04_1_0"
 				(polyline
 					(pts
 						(xy -3.81 3.81) (xy -3.81 -3.81) (xy 3.81 0) (xy -3.81 3.81)
@@ -112,7 +109,7 @@
 						)
 					)
 				)
-				(pin open_collector inverted
+				(pin output inverted
 					(at 7.62 0 180)
 					(length 3.81)
 					(name "~"
@@ -131,7 +128,7 @@
 					)
 				)
 			)
-			(symbol "74LS06N_2_0"
+			(symbol "74LS04_2_0"
 				(polyline
 					(pts
 						(xy -3.81 3.81) (xy -3.81 -3.81) (xy 3.81 0) (xy -3.81 3.81)
@@ -162,7 +159,7 @@
 						)
 					)
 				)
-				(pin open_collector inverted
+				(pin output inverted
 					(at 7.62 0 180)
 					(length 3.81)
 					(name "~"
@@ -181,7 +178,7 @@
 					)
 				)
 			)
-			(symbol "74LS06N_3_0"
+			(symbol "74LS04_3_0"
 				(polyline
 					(pts
 						(xy -3.81 3.81) (xy -3.81 -3.81) (xy 3.81 0) (xy -3.81 3.81)
@@ -212,7 +209,7 @@
 						)
 					)
 				)
-				(pin open_collector inverted
+				(pin output inverted
 					(at 7.62 0 180)
 					(length 3.81)
 					(name "~"
@@ -231,7 +228,7 @@
 					)
 				)
 			)
-			(symbol "74LS06N_4_0"
+			(symbol "74LS04_4_0"
 				(polyline
 					(pts
 						(xy -3.81 3.81) (xy -3.81 -3.81) (xy 3.81 0) (xy -3.81 3.81)
@@ -262,7 +259,7 @@
 						)
 					)
 				)
-				(pin open_collector inverted
+				(pin output inverted
 					(at 7.62 0 180)
 					(length 3.81)
 					(name "~"
@@ -281,7 +278,7 @@
 					)
 				)
 			)
-			(symbol "74LS06N_5_0"
+			(symbol "74LS04_5_0"
 				(polyline
 					(pts
 						(xy -3.81 3.81) (xy -3.81 -3.81) (xy 3.81 0) (xy -3.81 3.81)
@@ -312,7 +309,7 @@
 						)
 					)
 				)
-				(pin open_collector inverted
+				(pin output inverted
 					(at 7.62 0 180)
 					(length 3.81)
 					(name "~"
@@ -331,7 +328,7 @@
 					)
 				)
 			)
-			(symbol "74LS06N_6_0"
+			(symbol "74LS04_6_0"
 				(polyline
 					(pts
 						(xy -3.81 3.81) (xy -3.81 -3.81) (xy 3.81 0) (xy -3.81 3.81)
@@ -362,7 +359,7 @@
 						)
 					)
 				)
-				(pin open_collector inverted
+				(pin output inverted
 					(at 7.62 0 180)
 					(length 3.81)
 					(name "~"
@@ -381,7 +378,7 @@
 					)
 				)
 			)
-			(symbol "74LS06N_7_0"
+			(symbol "74LS04_7_0"
 				(pin power_in line
 					(at 0 12.7 270)
 					(length 5.08)
@@ -419,7 +416,7 @@
 					)
 				)
 			)
-			(symbol "74LS06N_7_1"
+			(symbol "74LS04_7_1"
 				(rectangle
 					(start -5.08 7.62)
 					(end 5.08 -7.62)
@@ -2704,7 +2701,7 @@
 		)
 		(uuid "6980b9bc-bcae-4ac5-800b-2f087ec1b4df")
 	)
-	(hierarchical_label "KD[0..4]"
+	(hierarchical_label "KD[1..4]"
 		(shape input)
 		(at 236.22 90.17 180)
 		(effects
@@ -2742,7 +2739,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P5.08mm_Vertical"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
 			(at 77.47 134.62 0)
 			(effects
 				(font
@@ -2946,7 +2943,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P5.08mm_Vertical"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
 			(at 149.86 59.69 0)
 			(effects
 				(font
@@ -2998,7 +2995,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2bc82cde-9744-465d-aa9c-f864bfd18c03")
-		(property "Reference" "R48"
+		(property "Reference" "R448"
 			(at 138.43 153.6699 0)
 			(effects
 				(font
@@ -3016,7 +3013,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P5.08mm_Vertical"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
 			(at 134.112 154.94 90)
 			(effects
 				(font
@@ -3052,7 +3049,7 @@
 		(instances
 			(project "SYM-1"
 				(path "/12882ae0-ee92-4cfd-99ea-b49ca74b2a9a/9da14700-6012-4d9c-9986-e8269aaf9094"
-					(reference "R48")
+					(reference "R448")
 					(unit 1)
 				)
 			)
@@ -3226,7 +3223,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "46bcac91-f156-414d-978f-b688677df9ea")
-		(property "Reference" "Q6"
+		(property "Reference" "Q31"
 			(at 120.65 123.1901 0)
 			(effects
 				(font
@@ -3286,32 +3283,31 @@
 		(instances
 			(project "SYM-1"
 				(path "/12882ae0-ee92-4cfd-99ea-b49ca74b2a9a/9da14700-6012-4d9c-9986-e8269aaf9094"
-					(reference "Q6")
+					(reference "Q31")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "74xx:74LS06N")
-		(at 166.37 121.92 0)
-		(mirror y)
-		(unit 1)
+		(lib_id "74xx:74LS04")
+		(at 180.34 63.5 0)
+		(unit 4)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "55587905-c846-4ab8-8bbf-ca3fb8b3267c")
-		(property "Reference" "U38"
-			(at 166.37 114.3 0)
+		(uuid "5fac7a9b-718c-4207-ba3a-b38c04257936")
+		(property "Reference" "U24"
+			(at 180.34 58.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" "74LS06N"
-			(at 166.37 116.84 0)
+		(property "Value" "74LS04"
+			(at 180.34 68.58 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3319,7 +3315,7 @@
 			)
 		)
 		(property "Footprint" "Package_DIP:DIP-14_W7.62mm_LongPads"
-			(at 166.37 121.92 0)
+			(at 180.34 63.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3327,8 +3323,8 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "http://www.ti.com/lit/gpn/sn74LS06N"
-			(at 166.37 121.92 0)
+		(property "Datasheet" "http://www.ti.com/lit/gpn/sn74LS04"
+			(at 180.34 63.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3336,62 +3332,61 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Inverter Open Collect"
-			(at 166.37 121.92 0)
+		(property "Description" "Hex Inverter"
+			(at 180.34 63.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
-		)
-		(pin "7"
-			(uuid "d4bef5e0-1bec-426d-af95-401958c1b108")
-		)
-		(pin "4"
-			(uuid "c690fed1-d7b7-4607-9969-c171006230df")
-		)
-		(pin "11"
-			(uuid "c7bf6bd1-3580-4d1d-80e8-87c220ec81a5")
-		)
-		(pin "8"
-			(uuid "4d4cfa0d-bf62-4fdc-8ba6-c54406e67c11")
-		)
-		(pin "13"
-			(uuid "737c6db1-c9d8-45c0-8862-c969e27051c7")
-		)
-		(pin "10"
-			(uuid "3381023d-ec0b-46db-8fbf-dd0b5f6d4cca")
-		)
-		(pin "14"
-			(uuid "b87f2f93-35f5-4e28-8cd5-27b4443dd4e7")
-		)
-		(pin "2"
-			(uuid "585eb9bd-740c-482f-a633-e1422e2f66a8")
 		)
 		(pin "1"
-			(uuid "2a7aa6d8-61bf-4a36-bb0b-990728faf002")
+			(uuid "915226b4-fe40-4872-bc2a-395b435a2e92")
+		)
+		(pin "2"
+			(uuid "d520a0ab-a6bc-42dd-ab73-4b176d116f70")
 		)
 		(pin "3"
-			(uuid "a3d86b53-fdf4-451d-af4e-b8d4fe2c2b29")
+			(uuid "628499d2-8b42-43be-a524-586c217f7f60")
+		)
+		(pin "4"
+			(uuid "f8ae011a-48ba-46df-a69d-fb189c06c99d")
 		)
 		(pin "5"
-			(uuid "3d5e8311-a961-4b5d-b6ea-12741aadc8ac")
+			(uuid "3b442667-eb20-47ab-b135-1bd643aa22fe")
 		)
 		(pin "6"
-			(uuid "9dd86166-4c48-4f2a-bd90-3d2a14cbf561")
+			(uuid "7e5b017a-7be7-460e-bb72-2c5957e4a363")
+		)
+		(pin "8"
+			(uuid "9de77b67-189a-4841-be81-4e348769d6f5")
 		)
 		(pin "9"
-			(uuid "5f82dd7d-ea42-487e-9d35-989829e96f0f")
+			(uuid "c18d605a-653d-4317-92ad-4fa92c962574")
+		)
+		(pin "10"
+			(uuid "58fbda34-e62f-4525-a3b1-91a77c26980f")
+		)
+		(pin "11"
+			(uuid "c6977593-c5f4-459e-8b7a-4f90bdf9afd8")
 		)
 		(pin "12"
-			(uuid "eb810dc5-a4e0-4433-bd3f-0de86a4d77d4")
+			(uuid "29b48e50-7d55-4e3d-a539-4a2586bb6a12")
+		)
+		(pin "13"
+			(uuid "20e45521-6283-425d-9001-b9d73e16c8df")
+		)
+		(pin "14"
+			(uuid "c1268079-c813-41a7-bb84-503ba3f1a9d0")
+		)
+		(pin "7"
+			(uuid "2d5ff2c7-9901-4fc1-a95c-b3ae98b7ab8d")
 		)
 		(instances
 			(project "SYM-1"
 				(path "/12882ae0-ee92-4cfd-99ea-b49ca74b2a9a/9da14700-6012-4d9c-9986-e8269aaf9094"
-					(reference "U38")
-					(unit 1)
+					(reference "U24")
+					(unit 4)
 				)
 			)
 		)
@@ -3490,7 +3485,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P5.08mm_Vertical"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
 			(at 123.19 143.51 0)
 			(effects
 				(font
@@ -3542,7 +3537,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6cff5297-ae1e-4ee2-b2bd-7ee0ccf3a474")
-		(property "Reference" "R32"
+		(property "Reference" "R432"
 			(at 119.38 153.6699 0)
 			(effects
 				(font
@@ -3560,7 +3555,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P5.08mm_Vertical"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
 			(at 115.062 154.94 90)
 			(effects
 				(font
@@ -3596,7 +3591,7 @@
 		(instances
 			(project ""
 				(path "/12882ae0-ee92-4cfd-99ea-b49ca74b2a9a/9da14700-6012-4d9c-9986-e8269aaf9094"
-					(reference "R32")
+					(reference "R432")
 					(unit 1)
 				)
 			)
@@ -3629,7 +3624,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P5.08mm_Vertical"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
 			(at 77.47 64.77 0)
 			(effects
 				(font
@@ -3672,110 +3667,6 @@
 		)
 	)
 	(symbol
-		(lib_id "74xx:74LS06N")
-		(at 180.34 63.5 0)
-		(unit 3)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "ae996a06-5602-4085-927c-3d89ec2d5daf")
-		(property "Reference" "U38"
-			(at 180.34 54.61 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "74LS06N"
-			(at 180.34 57.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_DIP:DIP-14_W7.62mm_LongPads"
-			(at 180.34 63.5 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "http://www.ti.com/lit/gpn/sn74LS06N"
-			(at 180.34 63.5 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Inverter Open Collect"
-			(at 180.34 63.5 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "7"
-			(uuid "d4bef5e0-1bec-426d-af95-401958c1b106")
-		)
-		(pin "4"
-			(uuid "c690fed1-d7b7-4607-9969-c171006230dd")
-		)
-		(pin "11"
-			(uuid "c7bf6bd1-3580-4d1d-80e8-87c220ec81a3")
-		)
-		(pin "8"
-			(uuid "4d4cfa0d-bf62-4fdc-8ba6-c54406e67c0f")
-		)
-		(pin "13"
-			(uuid "737c6db1-c9d8-45c0-8862-c969e27051c5")
-		)
-		(pin "10"
-			(uuid "3381023d-ec0b-46db-8fbf-dd0b5f6d4cc8")
-		)
-		(pin "14"
-			(uuid "b87f2f93-35f5-4e28-8cd5-27b4443dd4e5")
-		)
-		(pin "2"
-			(uuid "585eb9bd-740c-482f-a633-e1422e2f66a6")
-		)
-		(pin "1"
-			(uuid "2a7aa6d8-61bf-4a36-bb0b-990728faf000")
-		)
-		(pin "3"
-			(uuid "a3d86b53-fdf4-451d-af4e-b8d4fe2c2b27")
-		)
-		(pin "5"
-			(uuid "bc97fe72-3f42-4337-aff8-066031eba752")
-		)
-		(pin "6"
-			(uuid "d4535f9e-6bb5-45fb-b1ba-9a7779195a1e")
-		)
-		(pin "9"
-			(uuid "5f82dd7d-ea42-487e-9d35-989829e96f0d")
-		)
-		(pin "12"
-			(uuid "eb810dc5-a4e0-4433-bd3f-0de86a4d77d2")
-		)
-		(instances
-			(project ""
-				(path "/12882ae0-ee92-4cfd-99ea-b49ca74b2a9a/9da14700-6012-4d9c-9986-e8269aaf9094"
-					(reference "U38")
-					(unit 3)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R_Small")
 		(at 147.32 121.92 90)
 		(unit 1)
@@ -3802,7 +3693,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P5.08mm_Vertical"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
 			(at 147.32 121.92 0)
 			(effects
 				(font
@@ -3839,6 +3730,110 @@
 			(project "SYM-1"
 				(path "/12882ae0-ee92-4cfd-99ea-b49ca74b2a9a/9da14700-6012-4d9c-9986-e8269aaf9094"
 					(reference "R113")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "74xx:74LS04")
+		(at 166.37 121.92 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "bc6e3c3c-8708-4248-816d-6903ac1373b7")
+		(property "Reference" "U24"
+			(at 166.37 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "74LS04"
+			(at 166.37 115.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_DIP:DIP-14_W7.62mm_LongPads"
+			(at 166.37 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/gpn/sn74LS04"
+			(at 166.37 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Hex Inverter"
+			(at 166.37 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "7"
+			(uuid "4f4451b4-8e1b-44b9-b0fe-536f6e0d4c02")
+		)
+		(pin "13"
+			(uuid "9491df6c-9b80-4a00-9504-030725681e59")
+		)
+		(pin "14"
+			(uuid "2282b9ac-df56-4048-a487-490a227a313b")
+		)
+		(pin "4"
+			(uuid "162b0ae3-64a0-4cbe-93c2-cfd22049b418")
+		)
+		(pin "6"
+			(uuid "3cb9cff9-41ac-4cd9-8319-deff57efae5d")
+		)
+		(pin "12"
+			(uuid "bdd44b50-e708-4845-ba9f-791a961e9a7c")
+		)
+		(pin "9"
+			(uuid "14f2c3ac-6909-4992-8bda-41410ad205b5")
+		)
+		(pin "5"
+			(uuid "27ce6b94-80cb-4604-8f03-b0ee33bcdc0b")
+		)
+		(pin "3"
+			(uuid "a4e5c1d4-4fce-4c78-8b88-ebca24092e33")
+		)
+		(pin "2"
+			(uuid "8866861f-a3f6-41fb-9be3-981e2b527494")
+		)
+		(pin "1"
+			(uuid "a9652868-4118-4f70-81d0-7cde427ef53c")
+		)
+		(pin "11"
+			(uuid "322aba4b-bfaa-40d8-b151-b4bfeff2b1bb")
+		)
+		(pin "10"
+			(uuid "47ee8102-96e4-416c-9d81-b686ed296577")
+		)
+		(pin "8"
+			(uuid "19a51139-f1e3-4a90-9d58-6426473c9faf")
+		)
+		(instances
+			(project ""
+				(path "/12882ae0-ee92-4cfd-99ea-b49ca74b2a9a/9da14700-6012-4d9c-9986-e8269aaf9094"
+					(reference "U24")
 					(unit 1)
 				)
 			)
@@ -4026,7 +4021,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P5.08mm_Vertical"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
 			(at 134.62 115.57 0)
 			(effects
 				(font
@@ -4240,7 +4235,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P5.08mm_Vertical"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
 			(at 91.44 86.36 0)
 			(effects
 				(font
