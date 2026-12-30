@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "SYM-1_Library")(type "KiCad")(uri "${KIPRJMOD}/SYM-1_Library.pretty")(options "")(descr ""))
+)

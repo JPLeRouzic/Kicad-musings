@@ -1,0 +1,50 @@
+ERC report (2026-12-31T00:25:23+0100, Encoding UTF8)
+
+***** Sheet /
+[lib_symbol_issues]: Symbol '65816' not found in symbol library 'KIM-1_Library'
+    ; warning
+    @(4750 mils, 2850 mils): Symbol U5 [65816]
+[footprint_link_issues]: The current configuration does not include the footprint library 'KIM-1_Library'.
+    ; warning
+    @(13200 mils, 11850 mils): Symbol P1 [KIM_EXP]
+[footprint_link_issues]: The current configuration does not include the footprint library 'KIM-1_Library'.
+    ; warning
+    @(14500 mils, 11850 mils): Symbol P2 [KIM_APPL]
+[footprint_link_issues]: The current configuration does not include the footprint library 'KIM-1_Library'.
+    ; warning
+    @(21150 mils, 12000 mils): Symbol P3 [SYM_AA]
+[lib_symbol_issues]: Symbol 'SYM_AA' not found in symbol library 'KIM-1_Library'
+    ; warning
+    @(21150 mils, 12000 mils): Symbol P3 [SYM_AA]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Alius'
+    ; warning
+    @(3700 mils, 5300 mils): Symbol U27 [WDC65C22]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Alius'
+    ; warning
+    @(3800 mils, 6500 mils): Symbol U25 [WDC65C22]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Alius'
+    ; warning
+    @(12100 mils, 1400 mils): Symbol U28 [WDC65C22]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Alius'
+    ; warning
+    @(11000 mils, 6300 mils): Symbol U29 [WDC65C22]
+
+***** Sheet /Unused/
+
+***** Sheet /ROM_RAM/
+
+***** Sheet /UI_KBD/
+
+***** Sheet /cassette/
+
+***** Sheet /VIAs/
+
+***** Sheet /SCOPE/
+
+***** Sheet /Four_IO/
+
+***** Sheet /RS-232/
+
+***** Sheet /cpu_glue/
+
+ ** ERC messages: 9  Errors 0  Warnings 9

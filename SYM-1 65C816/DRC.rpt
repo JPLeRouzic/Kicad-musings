@@ -1,0 +1,1521 @@
+** Drc report for routed.kicad_pcb **
+** Created on 2026-12-31T00:05:57+0100 **
+
+** Found 427 DRC violations **
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(131.8000 mm, 133.7000 mm): Track [VCC] on B.Cu, length 0.1000 mm
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(244.2000 mm, 96.0000 mm): Via [/~{IRQ}] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(153.7000 mm, 100.1000 mm): Via [/Ø2] on F.Cu - B.Cu
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(184.5100 mm, 109.9100 mm): Track [/~{RDY}] on F.Cu, length 1.2600 mm
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(237.0000 mm, 147.0000 mm): Via [/~{R}/W] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(214.1000 mm, 90.2000 mm): Via [/A15] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(151.7100 mm, 112.1000 mm): Via [/A1] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(263.0000 mm, 107.7000 mm): Via [/~{RES}] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(230.3000 mm, 110.6000 mm): Via [/~{RES}] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(206.5000 mm, 90.2000 mm): Via [/~{RES}] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(239.3500 mm, 106.4000 mm): Via [/~{RES}] on F.Cu - B.Cu
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(266.4000 mm, 90.3000 mm): Track [/R/~{W}] on F.Cu, length 0.1000 mm
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(268.3000 mm, 95.0500 mm): Via [/R/~{W}] on F.Cu - B.Cu
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(185.4100 mm, 108.5000 mm): Track [/D7] on F.Cu, length 0.4243 mm
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(159.4380 mm, 98.8380 mm): Via [/A13] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(237.0000 mm, 103.9000 mm): Via [/COLB] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(178.8000 mm, 109.2000 mm): Via [/ROW3] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(158.6000 mm, 105.3000 mm): Via [Net-(U6-R)] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(230.0000 mm, 100.6000 mm): Via [Net-(CR5-A)] on F.Cu - B.Cu
+[shorting_items]: Items shorting two nets (nets Net-(U1-~{Q3}) and )
+    Local override; error
+    @(88.3000 mm, 55.8300 mm): PTH pad 20 [Net-(U1-~{Q3})] of U23
+    @(88.3000 mm, 55.8000 mm): Track [<no net>] on F.Cu, length 3.1113 mm
+[shorting_items]: Items shorting two nets (nets Net-(U1-~{Q3}) and )
+    Local override; error
+    @(88.3000 mm, 74.2200 mm): PTH pad 20 [Net-(U1-~{Q3})] of U22
+    @(88.5000 mm, 74.2000 mm): Track [<no net>] on F.Cu, length 2.4042 mm
+[shorting_items]: Items shorting two nets (nets Net-(D2-A) and )
+    Local override; error
+    @(95.6700 mm, 49.5500 mm): PTH pad 1 [Net-(D2-A)] of R3
+    @(91.7000 mm, 53.6000 mm): Track [<no net>] on B.Cu, length 5.6569 mm
+[shorting_items]: Items shorting two nets (nets  and Net-(U22-~{OE}))
+    Local override; error
+    @(95.7000 mm, 46.8000 mm): Track [<no net>] on B.Cu, length 1.3000 mm
+    @(95.6700 mm, 45.5000 mm): PTH pad 1 [Net-(U22-~{OE})] of R2
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.1578 mm; actual 0.1552 mm)
+    Rule: board setup constraints hole; error
+    @(221.3000 mm, 31.8000 mm): Track [/A9] on F.Cu, length 2.0000 mm
+    @(220.9250 mm, 31.5000 mm): Via [VCC] on F.Cu - B.Cu
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.1578 mm; actual 0.1523 mm)
+    Rule: board setup constraints hole; error
+    @(199.5000 mm, 37.2000 mm): Track [/PB6] on F.Cu, length 7.7782 mm
+    @(205.1000 mm, 32.2750 mm): Via [VCC] on F.Cu - B.Cu
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.1578 mm; actual 0.1500 mm)
+    Rule: board setup constraints hole; error
+    @(221.3000 mm, 31.8000 mm): Track [/A9] on F.Cu, length 2.0000 mm
+    @(222.2750 mm, 31.3250 mm): Via [VCC] on F.Cu - B.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.1000 mm; actual 0.0700 mm)
+    Rule: netclass 'Default'; error
+    @(274.7500 mm, 105.7500 mm): PTH pad 2 [VCC] of R36
+    @(274.1000 mm, 106.6000 mm): Via [/COLG] on F.Cu - B.Cu
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.1578 mm; actual 0.1530 mm)
+    Rule: board setup constraints hole; error
+    @(199.4500 mm, 126.0000 mm): Track [/D0] on B.Cu, length 0.1500 mm
+    @(199.7000 mm, 125.7000 mm): Via [/COLE] on F.Cu - B.Cu
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.1578 mm; actual 0.1530 mm)
+    Rule: board setup constraints hole; error
+    @(199.4500 mm, 125.8500 mm): Track [/D0] on B.Cu, length 0.1414 mm
+    @(199.7000 mm, 125.7000 mm): Via [/COLE] on F.Cu - B.Cu
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.1578 mm; actual 0.1523 mm)
+    Rule: board setup constraints hole; error
+    @(220.1000 mm, 33.0000 mm): Track [/A9] on F.Cu, length 1.6971 mm
+    @(220.9250 mm, 31.5000 mm): Via [VCC] on F.Cu - B.Cu
+[lib_footprint_mismatch]: Footprint 'TO-92_Inline' does not match copy in library 'Package_TO_SOT_THT'.
+    Local override; warning
+    @(66.2300 mm, 172.6100 mm): Footprint Q9
+[lib_footprint_mismatch]: Footprint 'C_Axial_L3.8mm_D2.6mm_P7.50mm_Horizontal' does not match copy in library 'Capacitor_THT'.
+    Local override; warning
+    @(46.0000 mm, 212.1000 mm): Footprint C15
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(145.6300 mm, 195.1000 mm): Footprint R123
+[lib_footprint_mismatch]: Footprint 'SW_PUSH_6mm' does not match copy in library 'Button_Switch_THT'.
+    Local override; warning
+    @(265.5000 mm, 204.0000 mm): Footprint SW_6
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(62.5000 mm, 220.0000 mm): Footprint R9
+[lib_footprint_mismatch]: Footprint 'D_DO-35_SOD27_P7.62mm_Horizontal' does not match copy in library 'Diode_THT'.
+    Local override; warning
+    @(134.4400 mm, 167.5000 mm): Footprint CR5
+[lib_footprint_mismatch]: Footprint 'TO-92_Inline' does not match copy in library 'Package_TO_SOT_THT'.
+    Local override; warning
+    @(227.0000 mm, 156.8800 mm): Footprint Q25
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(47.4400 mm, 128.2500 mm): Footprint R114
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(91.2500 mm, 216.8700 mm): Footprint R10
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0204_L3.6mm_D1.6mm_P5.08mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(255.9500 mm, 105.5800 mm): Footprint R28
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(47.4400 mm, 118.8000 mm): Footprint R106
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(47.4400 mm, 109.3500 mm): Footprint R102
+[lib_footprint_mismatch]: Footprint 'TO-92_Inline' does not match copy in library 'Package_TO_SOT_THT'.
+    Local override; warning
+    @(214.1400 mm, 213.2300 mm): Footprint Q32
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(51.1900 mm, 87.1000 mm): Footprint R44
+[lib_footprint_mismatch]: Footprint 'DSUB-9_Pins_Horizontal_P2.77x2.54mm_EdgePinOffset9.40mm' does not match copy in library 'Connector_Dsub'.
+    Local override; warning
+    @(46.2753 mm, 84.7100 mm): Footprint J1
+[lib_footprint_mismatch]: Footprint 'C_Axial_L3.8mm_D2.6mm_P7.50mm_Horizontal' does not match copy in library 'Capacitor_THT'.
+    Local override; warning
+    @(134.5000 mm, 185.5500 mm): Footprint C5
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(145.6300 mm, 198.2500 mm): Footprint R124
+[lib_footprint_mismatch]: Footprint 'SW_PUSH_6mm' does not match copy in library 'Button_Switch_THT'.
+    Local override; warning
+    @(265.5000 mm, 160.5000 mm): Footprint SW_AMEM1
+[lib_footprint_mismatch]: Footprint 'DIP-40_W15.24mm_LongPads' does not match copy in library 'Package_DIP'.
+    Local override; warning
+    @(186.9700 mm, 135.3750 mm): Footprint U5
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(72.5000 mm, 217.1200 mm): Footprint R321
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(60.2500 mm, 216.8700 mm): Footprint R5
+[lib_footprint_mismatch]: Footprint 'DIP-16_W7.62mm_LongPads' does not match copy in library 'Package_DIP'.
+    Local override; warning
+    @(111.7800 mm, 108.2500 mm): Footprint U11
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(81.0000 mm, 220.0000 mm): Footprint R6
+[lib_footprint_mismatch]: Footprint 'C_Axial_L3.8mm_D2.6mm_P7.50mm_Horizontal' does not match copy in library 'Capacitor_THT'.
+    Local override; warning
+    @(134.5000 mm, 181.4000 mm): Footprint C4
+[lib_footprint_mismatch]: Footprint 'SW_PUSH_6mm' does not match copy in library 'Button_Switch_THT'.
+    Local override; warning
+    @(265.5000 mm, 149.5000 mm): Footprint SW_RST1
+[lib_footprint_mismatch]: Footprint 'SW_PUSH_6mm' does not match copy in library 'Button_Switch_THT'.
+    Local override; warning
+    @(265.5000 mm, 171.5000 mm): Footprint SW_LR1
+[lib_footprint_mismatch]: Footprint 'C_Axial_L3.8mm_D2.6mm_P7.50mm_Horizontal' does not match copy in library 'Capacitor_THT'.
+    Local override; warning
+    @(134.5000 mm, 177.2500 mm): Footprint C3
+[lib_footprint_mismatch]: Footprint 'TO-92_Inline' does not match copy in library 'Package_TO_SOT_THT'.
+    Local override; warning
+    @(58.2300 mm, 172.6100 mm): Footprint Q17
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(145.6300 mm, 210.8500 mm): Footprint R211
+[lib_footprint_mismatch]: Footprint 'TO-92_Inline' does not match copy in library 'Package_TO_SOT_THT'.
+    Local override; warning
+    @(104.5000 mm, 214.5000 mm): Footprint Q3
+[lib_footprint_mismatch]: Footprint 'SW_PUSH_6mm' does not match copy in library 'Button_Switch_THT'.
+    Local override; warning
+    @(236.2500 mm, 181.7500 mm): Footprint SW_C1
+[lib_footprint_mismatch]: Footprint 'DIP-16_W7.62mm_LongPads' does not match copy in library 'Package_DIP'.
+    Local override; warning
+    @(209.8500 mm, 116.7100 mm): Footprint RN2
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(222.1900 mm, 211.4000 mm): Footprint R63
+[lib_footprint_mismatch]: Footprint 'DIP-40_W15.24mm_LongPads' does not match copy in library 'Package_DIP'.
+    Local override; warning
+    @(125.8400 mm, 49.7500 mm): Footprint U25
+[lib_footprint_mismatch]: Footprint 'TO-92_Inline' does not match copy in library 'Package_TO_SOT_THT'.
+    Local override; warning
+    @(227.0000 mm, 180.0400 mm): Footprint Q21
+[lib_footprint_mismatch]: Footprint 'SW_PUSH_6mm' does not match copy in library 'Button_Switch_THT'.
+    Local override; warning
+    @(236.2500 mm, 214.7500 mm): Footprint SW_0
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(222.1900 mm, 198.8000 mm): Footprint R59
+[lib_footprint_mismatch]: Footprint 'SW_PUSH_6mm' does not match copy in library 'Button_Switch_THT'.
+    Local override; warning
+    @(265.5000 mm, 192.5000 mm): Footprint SW_A1
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0204_L3.6mm_D1.6mm_P5.08mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(237.0500 mm, 105.5800 mm): Footprint R22
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(222.1900 mm, 201.9500 mm): Footprint R60
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(80.8800 mm, 207.0000 mm): Footprint R7
+[lib_footprint_mismatch]: Footprint 'C_Axial_L3.8mm_D2.6mm_P7.50mm_Horizontal' does not match copy in library 'Capacitor_THT'.
+    Local override; warning
+    @(173.0000 mm, 217.7500 mm): Footprint C2
+[lib_footprint_mismatch]: Footprint 'TO-92_Inline' does not match copy in library 'Package_TO_SOT_THT'.
+    Local override; warning
+    @(63.5000 mm, 142.0000 mm): Footprint Q31
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(145.6300 mm, 191.9500 mm): Footprint R95
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0204_L3.6mm_D1.6mm_P5.08mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(156.4200 mm, 177.8500 mm): Footprint R75
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(222.1900 mm, 217.7000 mm): Footprint R67
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(47.4400 mm, 131.4000 mm): Footprint R432
+[lib_footprint_mismatch]: Footprint 'SW_PUSH_6mm' does not match copy in library 'Button_Switch_THT'.
+    Local override; warning
+    @(265.5000 mm, 214.7500 mm): Footprint SW_2
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(119.2500 mm, 217.8700 mm): Footprint R17
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(111.0000 mm, 217.1200 mm): Footprint R14
+[lib_footprint_mismatch]: Footprint 'CERDIP-16_W7.62mm_SideBrazed_LongPads' does not match copy in library 'Package_DIP'.
+    Local override; warning
+    @(172.5000 mm, 141.5900 mm): Footprint U7
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(222.1900 mm, 208.2500 mm): Footprint R62
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0204_L3.6mm_D1.6mm_P5.08mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(131.2000 mm, 138.0400 mm): Footprint R19
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0204_L3.6mm_D1.6mm_P5.08mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(134.4200 mm, 172.6000 mm): Footprint R4
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(62.5000 mm, 207.0000 mm): Footprint R1
+[lib_footprint_mismatch]: Footprint 'SW_PUSH_6mm' does not match copy in library 'Button_Switch_THT'.
+    Local override; warning
+    @(265.5000 mm, 181.7500 mm): Footprint SW_E1
+[lib_footprint_mismatch]: Footprint 'SW_PUSH_6mm' does not match copy in library 'Button_Switch_THT'.
+    Local override; warning
+    @(236.2500 mm, 171.5000 mm): Footprint SW_CR1
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(47.4400 mm, 121.9500 mm): Footprint R111
+[lib_footprint_mismatch]: Footprint 'SW_PUSH_6mm' does not match copy in library 'Button_Switch_THT'.
+    Local override; warning
+    @(236.2500 mm, 204.0000 mm): Footprint SW_4
+[lib_footprint_mismatch]: Footprint 'D_DO-35_SOD27_P7.62mm_Horizontal' does not match copy in library 'Diode_THT'.
+    Local override; warning
+    @(156.3800 mm, 126.2500 mm): Footprint D8
+[lib_footprint_mismatch]: Footprint 'TO-92_Inline' does not match copy in library 'Package_TO_SOT_THT'.
+    Local override; warning
+    @(227.0000 mm, 185.8300 mm): Footprint Q20
+[lib_footprint_mismatch]: Footprint 'TO-92_Inline' does not match copy in library 'Package_TO_SOT_THT'.
+    Local override; warning
+    @(58.4600 mm, 185.0000 mm): Footprint Q19
+[lib_footprint_mismatch]: Footprint 'DIP-40_W15.24mm_LongPads' does not match copy in library 'Package_DIP'.
+    Local override; warning
+    @(75.2000 mm, 177.7400 mm): Footprint U28
+[lib_footprint_mismatch]: Footprint 'MAN72A' does not match copy in library 'Display_7Segment'.
+    Local override; warning
+    @(279.4225 mm, 117.3800 mm): Footprint U36
+[lib_footprint_mismatch]: Footprint 'TO-92_Inline' does not match copy in library 'Package_TO_SOT_THT'.
+    Local override; warning
+    @(53.0000 mm, 178.7500 mm): Footprint Q10
+[lib_footprint_mismatch]: Footprint 'D_DO-35_SOD27_P7.62mm_Horizontal' does not match copy in library 'Diode_THT'.
+    Local override; warning
+    @(48.3800 mm, 155.5000 mm): Footprint CR29
+[lib_footprint_mismatch]: Footprint 'DIP-28_W15.24mm' does not match copy in library 'Package_DIP'.
+    Local override; warning
+    @(67.9800 mm, 71.0700 mm): Footprint U23
+[lib_footprint_mismatch]: Footprint 'C_Axial_L3.8mm_D2.6mm_P7.50mm_Horizontal' does not match copy in library 'Capacitor_THT'.
+    Local override; warning
+    @(51.2900 mm, 97.0500 mm): Footprint C9
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(47.4400 mm, 134.5500 mm): Footprint R448
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(47.4400 mm, 115.6500 mm): Footprint R105
+[lib_footprint_mismatch]: Footprint 'DIP-40_W15.24mm_LongPads' does not match copy in library 'Package_DIP'.
+    Local override; warning
+    @(75.5300 mm, 199.2500 mm): Footprint U29
+[lib_footprint_mismatch]: Footprint 'C_Axial_L3.8mm_D2.6mm_P7.50mm_Horizontal' does not match copy in library 'Capacitor_THT'.
+    Local override; warning
+    @(46.0000 mm, 207.9500 mm): Footprint C1
+[lib_footprint_mismatch]: Footprint 'SW_PUSH_6mm' does not match copy in library 'Button_Switch_THT'.
+    Local override; warning
+    @(236.2500 mm, 160.5000 mm): Footprint SW_GO1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'KIM-1_Library'.
+    Local override; warning
+    @(85.1700 mm, 26.5000 mm): Footprint P2
+[lib_footprint_mismatch]: Footprint 'TO-92_Inline' does not match copy in library 'Package_TO_SOT_THT'.
+    Local override; warning
+    @(126.0000 mm, 214.7500 mm): Footprint Q4
+[lib_footprint_mismatch]: Footprint 'D_DO-35_SOD27_P7.62mm_Horizontal' does not match copy in library 'Diode_THT'.
+    Local override; warning
+    @(156.3800 mm, 122.7000 mm): Footprint D7
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(132.2500 mm, 217.1200 mm): Footprint R18
+[lib_footprint_mismatch]: Footprint 'D_DO-35_SOD27_P7.62mm_Horizontal' does not match copy in library 'Diode_THT'.
+    Local override; warning
+    @(48.3800 mm, 144.8500 mm): Footprint CR1
+[lib_footprint_mismatch]: Footprint 'D_DO-35_SOD27_P7.62mm_Horizontal' does not match copy in library 'Diode_THT'.
+    Local override; warning
+    @(172.5000 mm, 210.5000 mm): Footprint CR3
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(222.2500 mm, 223.7000 mm): Footprint R69
+[lib_footprint_mismatch]: Footprint 'DIP-14_W7.62mm_LongPads' does not match copy in library 'Package_DIP'.
+    Local override; warning
+    @(146.2200 mm, 147.9200 mm): Footprint U3
+[lib_footprint_mismatch]: Footprint 'DIP-14_W7.62mm_LongPads' does not match copy in library 'Package_DIP'.
+    Local override; warning
+    @(85.7200 mm, 131.4600 mm): Footprint U24
+[lib_footprint_mismatch]: Footprint 'MAN72A' does not match copy in library 'Display_7Segment'.
+    Local override; warning
+    @(232.8825 mm, 117.3800 mm): Footprint U32
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(145.6300 mm, 185.6500 mm): Footprint R92
+[lib_footprint_mismatch]: Footprint 'MAN72A' does not match copy in library 'Display_7Segment'.
+    Local override; warning
+    @(267.7875 mm, 117.3800 mm): Footprint U35
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0204_L3.6mm_D1.6mm_P5.08mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(249.6500 mm, 105.5800 mm): Footprint R26
+[lib_footprint_mismatch]: Footprint 'SW_PUSH_6mm' does not match copy in library 'Button_Switch_THT'.
+    Local override; warning
+    @(251.0000 mm, 192.5000 mm): Footprint SW_9
+[lib_footprint_mismatch]: Footprint 'DIP-14_W7.62mm_LongPads' does not match copy in library 'Package_DIP'.
+    Local override; warning
+    @(209.8500 mm, 140.3300 mm): Footprint U30
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0204_L3.6mm_D1.6mm_P5.08mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(146.9500 mm, 138.0400 mm): Footprint R32
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(222.1900 mm, 220.8500 mm): Footprint R68
+[lib_footprint_mismatch]: Footprint 'TO-92_Inline' does not match copy in library 'Package_TO_SOT_THT'.
+    Local override; warning
+    @(85.2500 mm, 214.5000 mm): Footprint Q2
+[lib_footprint_mismatch]: Footprint 'Buzzer_15x7.5RM7.6' does not match copy in library 'Buzzer_Beeper'.
+    Local override; warning
+    @(171.2600 mm, 196.3250 mm): Footprint LS1
+[lib_footprint_mismatch]: Footprint 'C_Axial_L3.8mm_D2.6mm_P7.50mm_Horizontal' does not match copy in library 'Capacitor_THT'.
+    Local override; warning
+    @(46.0000 mm, 216.2500 mm): Footprint C17
+[lib_footprint_issues]: The current configuration does not include the footprint library 'KIM-1_Library'.
+    Local override; warning
+    @(32.8400 mm, 162.3300 mm): Footprint P3
+[lib_footprint_mismatch]: Footprint 'DIP-8_W7.62mm_LongPads' does not match copy in library 'Package_DIP'.
+    Local override; warning
+    @(51.5300 mm, 60.4400 mm): Footprint U26
+[lib_footprint_mismatch]: Footprint 'SW_PUSH_6mm' does not match copy in library 'Button_Switch_THT'.
+    Local override; warning
+    @(251.0000 mm, 214.7500 mm): Footprint SW_1
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0204_L3.6mm_D1.6mm_P5.08mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(140.6500 mm, 138.0400 mm): Footprint R30
+[lib_footprint_mismatch]: Footprint 'SW_PUSH_6mm' does not match copy in library 'Button_Switch_THT'.
+    Local override; warning
+    @(236.4000 mm, 148.7500 mm): Footprint SW_LD1
+[lib_footprint_mismatch]: Footprint 'D_DO-41_SOD81_P10.16mm_Horizontal' does not match copy in library 'Diode_THT'.
+    Local override; warning
+    @(53.5900 mm, 196.0000 mm): Footprint CR33
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(51.1900 mm, 90.2500 mm): Footprint R45
+[lib_footprint_mismatch]: Footprint 'SW_PUSH_6mm' does not match copy in library 'Button_Switch_THT'.
+    Local override; warning
+    @(281.0000 mm, 181.7500 mm): Footprint SW_F1
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(145.6300 mm, 201.4000 mm): Footprint R126
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0204_L3.6mm_D1.6mm_P5.08mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(134.3500 mm, 138.0400 mm): Footprint R20
+[lib_footprint_mismatch]: Footprint 'MAN72A' does not match copy in library 'Display_7Segment'.
+    Local override; warning
+    @(244.5175 mm, 117.3800 mm): Footprint U33
+[lib_footprint_mismatch]: Footprint 'Hirose_DF13-08P-1.25DS_1x08_P1.25mm_Horizontal' does not match copy in library 'Connector_Hirose'.
+    Local override; warning
+    @(46.5000 mm, 53.7500 mm): Footprint J4
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(222.1900 mm, 214.5500 mm): Footprint R66
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(145.6300 mm, 207.7000 mm): Footprint R210
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(51.1900 mm, 93.4000 mm): Footprint R46
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(47.4400 mm, 125.1000 mm): Footprint R113
+[lib_footprint_mismatch]: Footprint 'MAN72A' does not match copy in library 'Display_7Segment'.
+    Local override; warning
+    @(221.2475 mm, 117.3800 mm): Footprint U31
+[lib_footprint_mismatch]: Footprint 'DIP-14_W7.62mm_LongPads' does not match copy in library 'Package_DIP'.
+    Local override; warning
+    @(209.8500 mm, 162.7100 mm): Footprint U8
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(145.6300 mm, 214.0000 mm): Footprint R381
+[lib_footprint_mismatch]: Footprint 'SW_PUSH_6mm' does not match copy in library 'Button_Switch_THT'.
+    Local override; warning
+    @(281.0000 mm, 160.5000 mm): Footprint SW_OFF1
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(145.6300 mm, 188.8000 mm): Footprint R93
+[lib_footprint_mismatch]: Footprint 'DIP-8_W7.62mm' does not match copy in library 'Package_DIP'.
+    Local override; warning
+    @(133.5350 mm, 155.1900 mm): Footprint U6
+[lib_footprint_mismatch]: Footprint 'SW_PUSH_6mm' does not match copy in library 'Button_Switch_THT'.
+    Local override; warning
+    @(281.0000 mm, 192.5000 mm): Footprint SW_B1
+[lib_footprint_mismatch]: Footprint 'TO-92_Inline' does not match copy in library 'Package_TO_SOT_THT'.
+    Local override; warning
+    @(63.5000 mm, 133.2500 mm): Footprint Q29
+[lib_footprint_mismatch]: Footprint 'TO-92_Inline' does not match copy in library 'Package_TO_SOT_THT'.
+    Local override; warning
+    @(227.0000 mm, 174.2500 mm): Footprint Q22
+[lib_footprint_mismatch]: Footprint 'DIP-28_W15.24mm' does not match copy in library 'Package_DIP'.
+    Local override; warning
+    @(67.9800 mm, 89.4600 mm): Footprint U22
+[lib_footprint_mismatch]: Footprint 'DIP-40_W15.24mm_LongPads' does not match copy in library 'Package_DIP'.
+    Local override; warning
+    @(272.1000 mm, 46.1700 mm): Footprint U27
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0204_L3.6mm_D1.6mm_P5.08mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(150.1000 mm, 138.0400 mm): Footprint R34
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(47.4400 mm, 112.5000 mm): Footprint R104
+[lib_footprint_mismatch]: Footprint 'SW_PUSH_6mm' does not match copy in library 'Button_Switch_THT'.
+    Local override; warning
+    @(251.0000 mm, 171.5000 mm): Footprint SW_UD1
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(100.8800 mm, 207.0000 mm): Footprint R12
+[lib_footprint_mismatch]: Footprint 'SW_PUSH_6mm' does not match copy in library 'Button_Switch_THT'.
+    Local override; warning
+    @(281.0000 mm, 204.0000 mm): Footprint SW_7
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0204_L3.6mm_D1.6mm_P5.08mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(252.8000 mm, 105.5800 mm): Footprint R27
+[lib_footprint_mismatch]: Footprint 'TO-92_Inline' does not match copy in library 'Package_TO_SOT_THT'.
+    Local override; warning
+    @(66.7300 mm, 184.8600 mm): Footprint Q18
+[lib_footprint_mismatch]: Footprint 'SW_PUSH_6mm' does not match copy in library 'Button_Switch_THT'.
+    Local override; warning
+    @(280.6500 mm, 149.7500 mm): Footprint SW_ON1
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(222.1900 mm, 205.1000 mm): Footprint R61
+[lib_footprint_mismatch]: Footprint 'D_DO-35_SOD27_P7.62mm_Horizontal' does not match copy in library 'Diode_THT'.
+    Local override; warning
+    @(48.3800 mm, 151.9500 mm): Footprint CR28
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0204_L3.6mm_D1.6mm_P5.08mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(156.4200 mm, 174.7000 mm): Footprint R56
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(98.7500 mm, 217.3700 mm): Footprint R13
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0204_L3.6mm_D1.6mm_P5.08mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(246.5000 mm, 105.5800 mm): Footprint R25
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(222.1900 mm, 195.6500 mm): Footprint R58
+[lib_footprint_mismatch]: Footprint 'D_DO-35_SOD27_P7.62mm_Horizontal' does not match copy in library 'Diode_THT'.
+    Local override; warning
+    @(156.3800 mm, 129.8000 mm): Footprint D9
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(78.7500 mm, 217.1200 mm): Footprint R8
+[lib_footprint_mismatch]: Footprint 'DIP-16_W7.62mm_LongPads' does not match copy in library 'Package_DIP'.
+    Local override; warning
+    @(210.5900 mm, 185.2100 mm): Footprint U37
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(145.6300 mm, 204.5500 mm): Footprint R128
+[lib_footprint_mismatch]: Footprint 'LED_D1.8mm_W1.8mm_H2.4mm_Horizontal_O1.27mm_Z8.2mm' does not match copy in library 'LED_THT'.
+    Local override; warning
+    @(200.5000 mm, 117.0000 mm): Footprint D1
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0204_L3.6mm_D1.6mm_P5.08mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(233.9000 mm, 105.5800 mm): Footprint R21
+[lib_footprint_mismatch]: Footprint 'D_DO-35_SOD27_P7.62mm_Horizontal' does not match copy in library 'Diode_THT'.
+    Local override; warning
+    @(156.3800 mm, 119.1500 mm): Footprint D6
+[lib_footprint_mismatch]: Footprint 'SW_PUSH_6mm' does not match copy in library 'Button_Switch_THT'.
+    Local override; warning
+    @(281.0000 mm, 214.7500 mm): Footprint SW_3
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(51.1900 mm, 77.6500 mm): Footprint R41
+[lib_footprint_mismatch]: Footprint 'MAN72A' does not match copy in library 'Display_7Segment'.
+    Local override; warning
+    @(256.1525 mm, 117.3800 mm): Footprint U34
+[lib_footprint_mismatch]: Footprint 'SW_PUSH_6mm' does not match copy in library 'Button_Switch_THT'.
+    Local override; warning
+    @(251.0000 mm, 204.0000 mm): Footprint SW_5
+[lib_footprint_mismatch]: Footprint 'SW_PUSH_6mm' does not match copy in library 'Button_Switch_THT'.
+    Local override; warning
+    @(236.2500 mm, 192.5000 mm): Footprint SW_8
+[lib_footprint_mismatch]: Footprint 'TO-92_Inline' does not match copy in library 'Package_TO_SOT_THT'.
+    Local override; warning
+    @(227.0000 mm, 162.6700 mm): Footprint Q24
+[lib_footprint_mismatch]: Footprint 'TO-92_Inline' does not match copy in library 'Package_TO_SOT_THT'.
+    Local override; warning
+    @(227.0000 mm, 168.4600 mm): Footprint Q23
+[lib_footprint_mismatch]: Footprint 'DIP-28_W15.24mm' does not match copy in library 'Package_DIP'.
+    Local override; warning
+    @(67.9800 mm, 126.2400 mm): Footprint U20
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(51.1900 mm, 80.8000 mm): Footprint R42
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(121.3800 mm, 207.0000 mm): Footprint R16
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0204_L3.6mm_D1.6mm_P5.08mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(243.3500 mm, 105.5800 mm): Footprint R24
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0204_L3.6mm_D1.6mm_P5.08mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(143.8000 mm, 138.0400 mm): Footprint R31
+[lib_footprint_mismatch]: Footprint 'DIP-16_W7.62mm_LongPads' does not match copy in library 'Package_DIP'.
+    Local override; warning
+    @(133.5900 mm, 108.2900 mm): Footprint U10
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(100.9400 mm, 220.0000 mm): Footprint R11
+[lib_footprint_mismatch]: Footprint 'DIP-28_W15.24mm' does not match copy in library 'Package_DIP'.
+    Local override; warning
+    @(67.9800 mm, 107.8500 mm): Footprint U21
+[lib_footprint_mismatch]: Footprint 'D_DO-35_SOD27_P7.62mm_Horizontal' does not match copy in library 'Diode_THT'.
+    Local override; warning
+    @(48.3800 mm, 148.4000 mm): Footprint CR2
+[lib_footprint_issues]: The current configuration does not include the footprint library 'KIM-1_Library'.
+    Local override; warning
+    @(241.7100 mm, 26.7500 mm): Footprint P1
+[lib_footprint_mismatch]: Footprint 'SW_PUSH_6mm' does not match copy in library 'Button_Switch_THT'.
+    Local override; warning
+    @(251.0000 mm, 181.7500 mm): Footprint SW_D1
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P5.08mm_Vertical' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(95.6700 mm, 45.5000 mm): Footprint R2
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(222.1900 mm, 192.5000 mm): Footprint R55
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0204_L3.6mm_D1.6mm_P5.08mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(137.5000 mm, 138.0400 mm): Footprint R29
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0204_L3.6mm_D1.6mm_P5.08mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(156.4200 mm, 181.0000 mm): Footprint R76
+[lib_footprint_mismatch]: Footprint 'SW_PUSH_6mm' does not match copy in library 'Button_Switch_THT'.
+    Local override; warning
+    @(250.7500 mm, 149.0000 mm): Footprint SW_SAV1
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(51.1900 mm, 83.9500 mm): Footprint R43
+[lib_footprint_mismatch]: Footprint 'SW_PUSH_6mm' does not match copy in library 'Button_Switch_THT'.
+    Local override; warning
+    @(281.0000 mm, 171.5000 mm): Footprint SW_SFT1
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0204_L3.6mm_D1.6mm_P5.08mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(240.2000 mm, 105.5800 mm): Footprint R23
+[lib_footprint_mismatch]: Footprint 'Crystal_HC33-U_Horizontal' does not match copy in library 'Crystal'.
+    Local override; warning
+    @(188.5800 mm, 202.6750 mm): Footprint Y2
+[lib_footprint_mismatch]: Footprint 'D_DO-35_SOD27_P7.62mm_Horizontal' does not match copy in library 'Diode_THT'.
+    Local override; warning
+    @(172.5000 mm, 214.0500 mm): Footprint CR4
+[lib_footprint_mismatch]: Footprint 'SW_PUSH_6mm' does not match copy in library 'Button_Switch_THT'.
+    Local override; warning
+    @(251.0000 mm, 160.5000 mm): Footprint SW_REG1
+[lib_footprint_mismatch]: Footprint 'TO-92_Inline' does not match copy in library 'Package_TO_SOT_THT'.
+    Local override; warning
+    @(66.1100 mm, 214.5000 mm): Footprint Q1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(241.0076 mm, 218.6267 mm): Reference field of R63
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(241.0076 mm, 196.3767 mm): Reference field of R59
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(241.0076 mm, 218.6267 mm): Reference field of R67
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(241.0076 mm, 218.6267 mm): Reference field of R68
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(241.0076 mm, 218.6267 mm): Reference field of R66
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(241.0076 mm, 196.3767 mm): Reference field of R58
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(241.0076 mm, 196.3767 mm): Reference field of R55
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(88.3000 mm, 55.8000 mm): Track [<no net>] on F.Cu, length 3.1113 mm
+    @(88.3000 mm, 55.8300 mm): PTH pad 20 [Net-(U1-~{Q3})] of U23
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(88.5000 mm, 74.2000 mm): Track [<no net>] on F.Cu, length 2.4042 mm
+    @(88.3000 mm, 74.2200 mm): PTH pad 20 [Net-(U1-~{Q3})] of U22
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(91.7000 mm, 53.6000 mm): Track [<no net>] on B.Cu, length 5.6569 mm
+    @(95.6700 mm, 49.5500 mm): PTH pad 1 [Net-(D2-A)] of R3
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(95.7000 mm, 46.8000 mm): Track [<no net>] on B.Cu, length 1.3000 mm
+    @(95.6700 mm, 45.5000 mm): PTH pad 1 [Net-(U22-~{OE})] of R2
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3900 mm): Rectangle of P1 on F.Mask
+    @(208.7000 mm, 28.4000 mm): Track [GND] on F.Cu, length 0.9899 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3900 mm): Rectangle of P1 on F.Mask
+    @(208.7000 mm, 28.4000 mm): Track [GND] on F.Cu, length 0.9899 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(130.7900 mm, 21.1400 mm): Rectangle of P2 on F.Mask
+    @(126.8000 mm, 29.8000 mm): Track [GND] on F.Cu, length 3.3000 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3900 mm): Rectangle of P1 on F.Mask
+    @(208.7000 mm, 28.4000 mm): Track [GND] on F.Cu, length 0.9899 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3900 mm): Rectangle of P1 on F.Mask
+    @(208.7000 mm, 28.4000 mm): Track [GND] on F.Cu, length 0.9899 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3900 mm): Rectangle of P1 on F.Mask
+    @(208.7000 mm, 28.4000 mm): Track [GND] on F.Cu, length 0.9899 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3900 mm): Rectangle of P1 on F.Mask
+    @(208.7000 mm, 28.4000 mm): Track [GND] on F.Cu, length 0.9899 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3900 mm): Rectangle of P1 on F.Mask
+    @(208.7000 mm, 28.4000 mm): Track [GND] on F.Cu, length 0.9899 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3900 mm): Rectangle of P1 on F.Mask
+    @(208.7000 mm, 28.4000 mm): Track [GND] on F.Cu, length 0.9899 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3900 mm): Rectangle of P1 on F.Mask
+    @(208.7000 mm, 28.4000 mm): Track [GND] on F.Cu, length 0.9899 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3900 mm): Rectangle of P1 on F.Mask
+    @(208.7000 mm, 28.4000 mm): Track [GND] on F.Cu, length 0.9899 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3900 mm): Rectangle of P1 on F.Mask
+    @(208.7000 mm, 28.4000 mm): Track [GND] on F.Cu, length 0.9899 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3900 mm): Rectangle of P1 on F.Mask
+    @(208.7000 mm, 28.4000 mm): Track [GND] on F.Cu, length 0.9899 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3900 mm): Rectangle of P1 on F.Mask
+    @(208.7000 mm, 28.4000 mm): Track [GND] on F.Cu, length 0.9899 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3900 mm): Rectangle of P1 on F.Mask
+    @(208.7000 mm, 28.4000 mm): Track [GND] on F.Cu, length 0.9899 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3900 mm): Rectangle of P1 on F.Mask
+    @(208.7000 mm, 28.4000 mm): Track [GND] on F.Cu, length 0.9899 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3900 mm): Rectangle of P1 on F.Mask
+    @(208.7000 mm, 28.4000 mm): Track [GND] on F.Cu, length 0.9899 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3900 mm): Rectangle of P1 on F.Mask
+    @(208.7000 mm, 28.4000 mm): Track [GND] on F.Cu, length 0.9899 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3900 mm): Rectangle of P1 on F.Mask
+    @(208.7000 mm, 28.4000 mm): Track [GND] on F.Cu, length 0.9899 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3900 mm): Rectangle of P1 on F.Mask
+    @(208.7000 mm, 28.4000 mm): Track [GND] on F.Cu, length 0.9899 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3900 mm): Rectangle of P1 on F.Mask
+    @(208.7000 mm, 28.4000 mm): Track [GND] on F.Cu, length 0.9899 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3900 mm): Rectangle of P1 on F.Mask
+    @(208.7000 mm, 28.4000 mm): Track [GND] on F.Cu, length 0.9899 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3900 mm): Rectangle of P1 on F.Mask
+    @(208.7000 mm, 28.4000 mm): Track [GND] on F.Cu, length 0.9899 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3900 mm): Rectangle of P1 on F.Mask
+    @(208.7000 mm, 28.4000 mm): Track [GND] on F.Cu, length 0.9899 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3900 mm): Rectangle of P1 on F.Mask
+    @(208.7000 mm, 28.4000 mm): Track [GND] on F.Cu, length 0.9899 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3900 mm): Rectangle of P1 on F.Mask
+    @(208.7000 mm, 28.4000 mm): Track [GND] on F.Cu, length 0.9899 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3900 mm): Rectangle of P1 on F.Mask
+    @(208.7000 mm, 28.4000 mm): Track [GND] on F.Cu, length 0.9899 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3900 mm): Rectangle of P1 on F.Mask
+    @(208.7000 mm, 28.4000 mm): Track [GND] on F.Cu, length 0.9899 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3900 mm): Rectangle of P1 on F.Mask
+    @(208.7000 mm, 28.4000 mm): Track [GND] on F.Cu, length 0.9899 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3900 mm): Rectangle of P1 on F.Mask
+    @(208.7000 mm, 28.4000 mm): Track [GND] on F.Cu, length 0.9899 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3900 mm): Rectangle of P1 on F.Mask
+    @(208.7000 mm, 28.4000 mm): Track [GND] on F.Cu, length 0.9899 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3900 mm): Rectangle of P1 on F.Mask
+    @(208.7000 mm, 28.4000 mm): Track [GND] on F.Cu, length 0.9899 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(130.7900 mm, 21.1400 mm): Rectangle of P2 on F.Mask
+    @(126.8000 mm, 29.8000 mm): Track [GND] on F.Cu, length 3.3000 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3900 mm): Rectangle of P1 on F.Mask
+    @(208.7000 mm, 28.4000 mm): Track [GND] on F.Cu, length 0.9899 mm
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3800 mm): Rectangle of P1 on B.Mask
+    @(212.8000 mm, 31.5000 mm): Via [GND] on F.Cu - B.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3900 mm): Rectangle of P1 on F.Mask
+    @(208.7000 mm, 28.4000 mm): Track [GND] on F.Cu, length 0.9899 mm
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3800 mm): Rectangle of P1 on B.Mask
+    @(212.8000 mm, 31.5000 mm): Via [GND] on F.Cu - B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3800 mm): Rectangle of P1 on B.Mask
+    @(212.8000 mm, 31.5000 mm): Via [GND] on F.Cu - B.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3900 mm): Rectangle of P1 on F.Mask
+    @(208.7000 mm, 28.4000 mm): Track [GND] on F.Cu, length 0.9899 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(27.4800 mm, 116.7100 mm): Rectangle of P3 on F.Mask
+    @(37.7000 mm, 119.1000 mm): Track [GND] on F.Cu, length 2.4042 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(27.4800 mm, 116.7100 mm): Rectangle of P3 on F.Mask
+    @(37.7000 mm, 119.1000 mm): Track [GND] on F.Cu, length 2.4042 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(27.4800 mm, 116.7100 mm): Rectangle of P3 on F.Mask
+    @(37.7000 mm, 119.1000 mm): Track [GND] on F.Cu, length 2.4042 mm
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(27.4700 mm, 116.7100 mm): Rectangle of P3 on B.Mask
+    @(41.3500 mm, 115.4250 mm): Track [VCC] on B.Cu, length 7.5307 mm
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(27.4700 mm, 116.7100 mm): Rectangle of P3 on B.Mask
+    @(41.3500 mm, 115.4250 mm): Track [VCC] on B.Cu, length 7.5307 mm
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(27.4700 mm, 116.7100 mm): Rectangle of P3 on B.Mask
+    @(41.3500 mm, 115.4250 mm): Track [VCC] on B.Cu, length 7.5307 mm
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3800 mm): Rectangle of P1 on B.Mask
+    @(212.8000 mm, 31.5000 mm): Via [GND] on F.Cu - B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3800 mm): Rectangle of P1 on B.Mask
+    @(212.8000 mm, 31.5000 mm): Via [GND] on F.Cu - B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3800 mm): Rectangle of P1 on B.Mask
+    @(212.8000 mm, 31.5000 mm): Via [GND] on F.Cu - B.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3900 mm): Rectangle of P1 on F.Mask
+    @(208.7000 mm, 28.4000 mm): Track [GND] on F.Cu, length 0.9899 mm
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3800 mm): Rectangle of P1 on B.Mask
+    @(212.8000 mm, 31.5000 mm): Via [GND] on F.Cu - B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3800 mm): Rectangle of P1 on B.Mask
+    @(212.8000 mm, 31.5000 mm): Via [GND] on F.Cu - B.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3900 mm): Rectangle of P1 on F.Mask
+    @(208.7000 mm, 28.4000 mm): Track [GND] on F.Cu, length 0.9899 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3900 mm): Rectangle of P1 on F.Mask
+    @(208.7000 mm, 28.4000 mm): Track [GND] on F.Cu, length 0.9899 mm
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3800 mm): Rectangle of P1 on B.Mask
+    @(212.8000 mm, 31.5000 mm): Via [GND] on F.Cu - B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3800 mm): Rectangle of P1 on B.Mask
+    @(212.8000 mm, 31.5000 mm): Via [GND] on F.Cu - B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3800 mm): Rectangle of P1 on B.Mask
+    @(212.8000 mm, 31.5000 mm): Via [GND] on F.Cu - B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3800 mm): Rectangle of P1 on B.Mask
+    @(212.8000 mm, 31.5000 mm): Via [GND] on F.Cu - B.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3900 mm): Rectangle of P1 on F.Mask
+    @(208.7000 mm, 28.4000 mm): Track [GND] on F.Cu, length 0.9899 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3900 mm): Rectangle of P1 on F.Mask
+    @(208.7000 mm, 28.4000 mm): Track [GND] on F.Cu, length 0.9899 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3900 mm): Rectangle of P1 on F.Mask
+    @(208.7000 mm, 28.4000 mm): Track [GND] on F.Cu, length 0.9899 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3900 mm): Rectangle of P1 on F.Mask
+    @(208.7000 mm, 28.4000 mm): Track [GND] on F.Cu, length 0.9899 mm
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3800 mm): Rectangle of P1 on B.Mask
+    @(212.8000 mm, 31.5000 mm): Via [GND] on F.Cu - B.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3900 mm): Rectangle of P1 on F.Mask
+    @(208.7000 mm, 28.4000 mm): Track [GND] on F.Cu, length 0.9899 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3900 mm): Rectangle of P1 on F.Mask
+    @(208.7000 mm, 28.4000 mm): Track [GND] on F.Cu, length 0.9899 mm
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3800 mm): Rectangle of P1 on B.Mask
+    @(212.8000 mm, 31.5000 mm): Via [GND] on F.Cu - B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3800 mm): Rectangle of P1 on B.Mask
+    @(212.8000 mm, 31.5000 mm): Via [GND] on F.Cu - B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3800 mm): Rectangle of P1 on B.Mask
+    @(212.8000 mm, 31.5000 mm): Via [GND] on F.Cu - B.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3900 mm): Rectangle of P1 on F.Mask
+    @(208.7000 mm, 28.4000 mm): Track [GND] on F.Cu, length 0.9899 mm
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3800 mm): Rectangle of P1 on B.Mask
+    @(212.8000 mm, 31.5000 mm): Via [GND] on F.Cu - B.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3900 mm): Rectangle of P1 on F.Mask
+    @(208.7000 mm, 28.4000 mm): Track [GND] on F.Cu, length 0.9899 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3900 mm): Rectangle of P1 on F.Mask
+    @(208.7000 mm, 28.4000 mm): Track [GND] on F.Cu, length 0.9899 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3900 mm): Rectangle of P1 on F.Mask
+    @(208.7000 mm, 28.4000 mm): Track [GND] on F.Cu, length 0.9899 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3900 mm): Rectangle of P1 on F.Mask
+    @(208.7000 mm, 28.4000 mm): Track [GND] on F.Cu, length 0.9899 mm
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3800 mm): Rectangle of P1 on B.Mask
+    @(212.8000 mm, 31.5000 mm): Via [GND] on F.Cu - B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3800 mm): Rectangle of P1 on B.Mask
+    @(212.8000 mm, 31.5000 mm): Via [GND] on F.Cu - B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3800 mm): Rectangle of P1 on B.Mask
+    @(212.8000 mm, 31.5000 mm): Via [GND] on F.Cu - B.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3900 mm): Rectangle of P1 on F.Mask
+    @(208.7000 mm, 28.4000 mm): Track [GND] on F.Cu, length 0.9899 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3900 mm): Rectangle of P1 on F.Mask
+    @(208.7000 mm, 28.4000 mm): Track [GND] on F.Cu, length 0.9899 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(27.4800 mm, 116.7100 mm): Rectangle of P3 on F.Mask
+    @(37.7000 mm, 119.1000 mm): Track [GND] on F.Cu, length 2.4042 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(27.4800 mm, 116.7100 mm): Rectangle of P3 on F.Mask
+    @(37.7000 mm, 119.1000 mm): Track [GND] on F.Cu, length 2.4042 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3900 mm): Rectangle of P1 on F.Mask
+    @(208.7000 mm, 28.4000 mm): Track [GND] on F.Cu, length 0.9899 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(27.4800 mm, 116.7100 mm): Rectangle of P3 on F.Mask
+    @(37.7000 mm, 119.1000 mm): Track [GND] on F.Cu, length 2.4042 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(27.4800 mm, 116.7100 mm): Rectangle of P3 on F.Mask
+    @(37.7000 mm, 119.1000 mm): Track [GND] on F.Cu, length 2.4042 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(27.4800 mm, 116.7100 mm): Rectangle of P3 on F.Mask
+    @(37.7000 mm, 119.1000 mm): Track [GND] on F.Cu, length 2.4042 mm
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(27.4700 mm, 116.7100 mm): Rectangle of P3 on B.Mask
+    @(41.3500 mm, 115.4250 mm): Track [VCC] on B.Cu, length 7.5307 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3900 mm): Rectangle of P1 on F.Mask
+    @(208.7000 mm, 28.4000 mm): Track [GND] on F.Cu, length 0.9899 mm
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3800 mm): Rectangle of P1 on B.Mask
+    @(212.8000 mm, 31.5000 mm): Via [GND] on F.Cu - B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3800 mm): Rectangle of P1 on B.Mask
+    @(212.8000 mm, 31.5000 mm): Via [GND] on F.Cu - B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3800 mm): Rectangle of P1 on B.Mask
+    @(212.8000 mm, 31.5000 mm): Via [GND] on F.Cu - B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3800 mm): Rectangle of P1 on B.Mask
+    @(212.8000 mm, 31.5000 mm): Via [GND] on F.Cu - B.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3900 mm): Rectangle of P1 on F.Mask
+    @(208.7000 mm, 28.4000 mm): Track [GND] on F.Cu, length 0.9899 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3900 mm): Rectangle of P1 on F.Mask
+    @(208.7000 mm, 28.4000 mm): Track [GND] on F.Cu, length 0.9899 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3900 mm): Rectangle of P1 on F.Mask
+    @(208.7000 mm, 28.4000 mm): Track [GND] on F.Cu, length 0.9899 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3900 mm): Rectangle of P1 on F.Mask
+    @(208.7000 mm, 28.4000 mm): Track [GND] on F.Cu, length 0.9899 mm
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3800 mm): Rectangle of P1 on B.Mask
+    @(212.8000 mm, 31.5000 mm): Via [GND] on F.Cu - B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3800 mm): Rectangle of P1 on B.Mask
+    @(212.8000 mm, 31.5000 mm): Via [GND] on F.Cu - B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3800 mm): Rectangle of P1 on B.Mask
+    @(212.8000 mm, 31.5000 mm): Via [GND] on F.Cu - B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3800 mm): Rectangle of P1 on B.Mask
+    @(212.8000 mm, 31.5000 mm): Via [GND] on F.Cu - B.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3900 mm): Rectangle of P1 on F.Mask
+    @(208.7000 mm, 28.4000 mm): Track [GND] on F.Cu, length 0.9899 mm
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3800 mm): Rectangle of P1 on B.Mask
+    @(212.8000 mm, 31.5000 mm): Via [GND] on F.Cu - B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3800 mm): Rectangle of P1 on B.Mask
+    @(212.8000 mm, 31.5000 mm): Via [GND] on F.Cu - B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3800 mm): Rectangle of P1 on B.Mask
+    @(212.8000 mm, 31.5000 mm): Via [GND] on F.Cu - B.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3900 mm): Rectangle of P1 on F.Mask
+    @(208.7000 mm, 28.4000 mm): Track [GND] on F.Cu, length 0.9899 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(287.3300 mm, 21.3900 mm): Rectangle of P1 on F.Mask
+    @(208.7000 mm, 28.4000 mm): Track [GND] on F.Cu, length 0.9899 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(130.7900 mm, 21.1400 mm): Rectangle of P2 on F.Mask
+    @(126.8000 mm, 29.8000 mm): Track [GND] on F.Cu, length 3.3000 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(130.7900 mm, 21.1400 mm): Rectangle of P2 on F.Mask
+    @(126.8000 mm, 29.8000 mm): Track [GND] on F.Cu, length 3.3000 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(130.7900 mm, 21.1400 mm): Rectangle of P2 on F.Mask
+    @(126.8000 mm, 29.8000 mm): Track [GND] on F.Cu, length 3.3000 mm
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(130.7900 mm, 21.1300 mm): Rectangle of P2 on B.Mask
+    @(104.1000 mm, 31.2000 mm): Via [VCC] on F.Cu - B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(130.7900 mm, 21.1300 mm): Rectangle of P2 on B.Mask
+    @(104.1000 mm, 31.2000 mm): Via [VCC] on F.Cu - B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(130.7900 mm, 21.1300 mm): Rectangle of P2 on B.Mask
+    @(104.1000 mm, 31.2000 mm): Via [VCC] on F.Cu - B.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(130.7900 mm, 21.1400 mm): Rectangle of P2 on F.Mask
+    @(126.8000 mm, 29.8000 mm): Track [GND] on F.Cu, length 3.3000 mm
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(130.7900 mm, 21.1300 mm): Rectangle of P2 on B.Mask
+    @(104.1000 mm, 31.2000 mm): Via [VCC] on F.Cu - B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(130.7900 mm, 21.1300 mm): Rectangle of P2 on B.Mask
+    @(104.1000 mm, 31.2000 mm): Via [VCC] on F.Cu - B.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(130.7900 mm, 21.1400 mm): Rectangle of P2 on F.Mask
+    @(126.8000 mm, 29.8000 mm): Track [GND] on F.Cu, length 3.3000 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(130.7900 mm, 21.1400 mm): Rectangle of P2 on F.Mask
+    @(126.8000 mm, 29.8000 mm): Track [GND] on F.Cu, length 3.3000 mm
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(130.7900 mm, 21.1300 mm): Rectangle of P2 on B.Mask
+    @(104.1000 mm, 31.2000 mm): Via [VCC] on F.Cu - B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(130.7900 mm, 21.1300 mm): Rectangle of P2 on B.Mask
+    @(104.1000 mm, 31.2000 mm): Via [VCC] on F.Cu - B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(130.7900 mm, 21.1300 mm): Rectangle of P2 on B.Mask
+    @(104.1000 mm, 31.2000 mm): Via [VCC] on F.Cu - B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(130.7900 mm, 21.1300 mm): Rectangle of P2 on B.Mask
+    @(104.1000 mm, 31.2000 mm): Via [VCC] on F.Cu - B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(130.7900 mm, 21.1300 mm): Rectangle of P2 on B.Mask
+    @(104.1000 mm, 31.2000 mm): Via [VCC] on F.Cu - B.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(130.7900 mm, 21.1400 mm): Rectangle of P2 on F.Mask
+    @(126.8000 mm, 29.8000 mm): Track [GND] on F.Cu, length 3.3000 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(130.7900 mm, 21.1400 mm): Rectangle of P2 on F.Mask
+    @(126.8000 mm, 29.8000 mm): Track [GND] on F.Cu, length 3.3000 mm
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(130.7900 mm, 21.1300 mm): Rectangle of P2 on B.Mask
+    @(104.1000 mm, 31.2000 mm): Via [VCC] on F.Cu - B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(130.7900 mm, 21.1300 mm): Rectangle of P2 on B.Mask
+    @(104.1000 mm, 31.2000 mm): Via [VCC] on F.Cu - B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(130.7900 mm, 21.1300 mm): Rectangle of P2 on B.Mask
+    @(104.1000 mm, 31.2000 mm): Via [VCC] on F.Cu - B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(130.7900 mm, 21.1300 mm): Rectangle of P2 on B.Mask
+    @(104.1000 mm, 31.2000 mm): Via [VCC] on F.Cu - B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(130.7900 mm, 21.1300 mm): Rectangle of P2 on B.Mask
+    @(104.1000 mm, 31.2000 mm): Via [VCC] on F.Cu - B.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(130.7900 mm, 21.1400 mm): Rectangle of P2 on F.Mask
+    @(126.8000 mm, 29.8000 mm): Track [GND] on F.Cu, length 3.3000 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(130.7900 mm, 21.1400 mm): Rectangle of P2 on F.Mask
+    @(126.8000 mm, 29.8000 mm): Track [GND] on F.Cu, length 3.3000 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(130.7900 mm, 21.1400 mm): Rectangle of P2 on F.Mask
+    @(126.8000 mm, 29.8000 mm): Track [GND] on F.Cu, length 3.3000 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(130.7900 mm, 21.1400 mm): Rectangle of P2 on F.Mask
+    @(126.8000 mm, 29.8000 mm): Track [GND] on F.Cu, length 3.3000 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(130.7900 mm, 21.1400 mm): Rectangle of P2 on F.Mask
+    @(126.8000 mm, 29.8000 mm): Track [GND] on F.Cu, length 3.3000 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(130.7900 mm, 21.1400 mm): Rectangle of P2 on F.Mask
+    @(126.8000 mm, 29.8000 mm): Track [GND] on F.Cu, length 3.3000 mm
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(130.7900 mm, 21.1300 mm): Rectangle of P2 on B.Mask
+    @(104.1000 mm, 31.2000 mm): Via [VCC] on F.Cu - B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(130.7900 mm, 21.1300 mm): Rectangle of P2 on B.Mask
+    @(104.1000 mm, 31.2000 mm): Via [VCC] on F.Cu - B.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(130.7900 mm, 21.1400 mm): Rectangle of P2 on F.Mask
+    @(126.8000 mm, 29.8000 mm): Track [GND] on F.Cu, length 3.3000 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(130.7900 mm, 21.1400 mm): Rectangle of P2 on F.Mask
+    @(126.8000 mm, 29.8000 mm): Track [GND] on F.Cu, length 3.3000 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(130.7900 mm, 21.1400 mm): Rectangle of P2 on F.Mask
+    @(126.8000 mm, 29.8000 mm): Track [GND] on F.Cu, length 3.3000 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(130.7900 mm, 21.1400 mm): Rectangle of P2 on F.Mask
+    @(126.8000 mm, 29.8000 mm): Track [GND] on F.Cu, length 3.3000 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(130.7900 mm, 21.1400 mm): Rectangle of P2 on F.Mask
+    @(126.8000 mm, 29.8000 mm): Track [GND] on F.Cu, length 3.3000 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(130.7900 mm, 21.1400 mm): Rectangle of P2 on F.Mask
+    @(126.8000 mm, 29.8000 mm): Track [GND] on F.Cu, length 3.3000 mm
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(130.7900 mm, 21.1300 mm): Rectangle of P2 on B.Mask
+    @(104.1000 mm, 31.2000 mm): Via [VCC] on F.Cu - B.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(130.7900 mm, 21.1400 mm): Rectangle of P2 on F.Mask
+    @(126.8000 mm, 29.8000 mm): Track [GND] on F.Cu, length 3.3000 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(130.7900 mm, 21.1400 mm): Rectangle of P2 on F.Mask
+    @(126.8000 mm, 29.8000 mm): Track [GND] on F.Cu, length 3.3000 mm
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(130.7900 mm, 21.1300 mm): Rectangle of P2 on B.Mask
+    @(104.1000 mm, 31.2000 mm): Via [VCC] on F.Cu - B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(130.7900 mm, 21.1300 mm): Rectangle of P2 on B.Mask
+    @(104.1000 mm, 31.2000 mm): Via [VCC] on F.Cu - B.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(130.7900 mm, 21.1400 mm): Rectangle of P2 on F.Mask
+    @(126.8000 mm, 29.8000 mm): Track [GND] on F.Cu, length 3.3000 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(130.7900 mm, 21.1400 mm): Rectangle of P2 on F.Mask
+    @(126.8000 mm, 29.8000 mm): Track [GND] on F.Cu, length 3.3000 mm
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(130.7900 mm, 21.1300 mm): Rectangle of P2 on B.Mask
+    @(104.1000 mm, 31.2000 mm): Via [VCC] on F.Cu - B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(130.7900 mm, 21.1300 mm): Rectangle of P2 on B.Mask
+    @(104.1000 mm, 31.2000 mm): Via [VCC] on F.Cu - B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(130.7900 mm, 21.1300 mm): Rectangle of P2 on B.Mask
+    @(104.1000 mm, 31.2000 mm): Via [VCC] on F.Cu - B.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(130.7900 mm, 21.1400 mm): Rectangle of P2 on F.Mask
+    @(126.8000 mm, 29.8000 mm): Track [GND] on F.Cu, length 3.3000 mm
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(130.7900 mm, 21.1300 mm): Rectangle of P2 on B.Mask
+    @(104.1000 mm, 31.2000 mm): Via [VCC] on F.Cu - B.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(130.7900 mm, 21.1400 mm): Rectangle of P2 on F.Mask
+    @(126.8000 mm, 29.8000 mm): Track [GND] on F.Cu, length 3.3000 mm
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(130.7900 mm, 21.1300 mm): Rectangle of P2 on B.Mask
+    @(104.1000 mm, 31.2000 mm): Via [VCC] on F.Cu - B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(130.7900 mm, 21.1300 mm): Rectangle of P2 on B.Mask
+    @(104.1000 mm, 31.2000 mm): Via [VCC] on F.Cu - B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(130.7900 mm, 21.1300 mm): Rectangle of P2 on B.Mask
+    @(104.1000 mm, 31.2000 mm): Via [VCC] on F.Cu - B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(130.7900 mm, 21.1300 mm): Rectangle of P2 on B.Mask
+    @(104.1000 mm, 31.2000 mm): Via [VCC] on F.Cu - B.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(130.7900 mm, 21.1400 mm): Rectangle of P2 on F.Mask
+    @(126.8000 mm, 29.8000 mm): Track [GND] on F.Cu, length 3.3000 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(130.7900 mm, 21.1400 mm): Rectangle of P2 on F.Mask
+    @(126.8000 mm, 29.8000 mm): Track [GND] on F.Cu, length 3.3000 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(130.7900 mm, 21.1400 mm): Rectangle of P2 on F.Mask
+    @(126.8000 mm, 29.8000 mm): Track [GND] on F.Cu, length 3.3000 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(130.7900 mm, 21.1400 mm): Rectangle of P2 on F.Mask
+    @(126.8000 mm, 29.8000 mm): Track [GND] on F.Cu, length 3.3000 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(130.7900 mm, 21.1400 mm): Rectangle of P2 on F.Mask
+    @(126.8000 mm, 29.8000 mm): Track [GND] on F.Cu, length 3.3000 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(130.7900 mm, 21.1400 mm): Rectangle of P2 on F.Mask
+    @(126.8000 mm, 29.8000 mm): Track [GND] on F.Cu, length 3.3000 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(130.7900 mm, 21.1400 mm): Rectangle of P2 on F.Mask
+    @(126.8000 mm, 29.8000 mm): Track [GND] on F.Cu, length 3.3000 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(130.7900 mm, 21.1400 mm): Rectangle of P2 on F.Mask
+    @(126.8000 mm, 29.8000 mm): Track [GND] on F.Cu, length 3.3000 mm
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(130.7900 mm, 21.1300 mm): Rectangle of P2 on B.Mask
+    @(104.1000 mm, 31.2000 mm): Via [VCC] on F.Cu - B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(27.4700 mm, 116.7100 mm): Rectangle of P3 on B.Mask
+    @(41.3500 mm, 115.4250 mm): Track [VCC] on B.Cu, length 7.5307 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(130.7900 mm, 21.1400 mm): Rectangle of P2 on F.Mask
+    @(126.8000 mm, 29.8000 mm): Track [GND] on F.Cu, length 3.3000 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(130.7900 mm, 21.1400 mm): Rectangle of P2 on F.Mask
+    @(126.8000 mm, 29.8000 mm): Track [GND] on F.Cu, length 3.3000 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(27.4800 mm, 116.7100 mm): Rectangle of P3 on F.Mask
+    @(37.7000 mm, 119.1000 mm): Track [GND] on F.Cu, length 2.4042 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(27.4800 mm, 116.7100 mm): Rectangle of P3 on F.Mask
+    @(37.7000 mm, 119.1000 mm): Track [GND] on F.Cu, length 2.4042 mm
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(27.4700 mm, 116.7100 mm): Rectangle of P3 on B.Mask
+    @(41.3500 mm, 115.4250 mm): Track [VCC] on B.Cu, length 7.5307 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(27.4800 mm, 116.7100 mm): Rectangle of P3 on F.Mask
+    @(37.7000 mm, 119.1000 mm): Track [GND] on F.Cu, length 2.4042 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(27.4800 mm, 116.7100 mm): Rectangle of P3 on F.Mask
+    @(37.7000 mm, 119.1000 mm): Track [GND] on F.Cu, length 2.4042 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(27.4800 mm, 116.7100 mm): Rectangle of P3 on F.Mask
+    @(37.7000 mm, 119.1000 mm): Track [GND] on F.Cu, length 2.4042 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(27.4800 mm, 116.7100 mm): Rectangle of P3 on F.Mask
+    @(37.7000 mm, 119.1000 mm): Track [GND] on F.Cu, length 2.4042 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(27.4800 mm, 116.7100 mm): Rectangle of P3 on F.Mask
+    @(37.7000 mm, 119.1000 mm): Track [GND] on F.Cu, length 2.4042 mm
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(27.4700 mm, 116.7100 mm): Rectangle of P3 on B.Mask
+    @(41.3500 mm, 115.4250 mm): Track [VCC] on B.Cu, length 7.5307 mm
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(27.4700 mm, 116.7100 mm): Rectangle of P3 on B.Mask
+    @(41.3500 mm, 115.4250 mm): Track [VCC] on B.Cu, length 7.5307 mm
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(27.4700 mm, 116.7100 mm): Rectangle of P3 on B.Mask
+    @(41.3500 mm, 115.4250 mm): Track [VCC] on B.Cu, length 7.5307 mm
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(27.4700 mm, 116.7100 mm): Rectangle of P3 on B.Mask
+    @(41.3500 mm, 115.4250 mm): Track [VCC] on B.Cu, length 7.5307 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(27.4800 mm, 116.7100 mm): Rectangle of P3 on F.Mask
+    @(37.7000 mm, 119.1000 mm): Track [GND] on F.Cu, length 2.4042 mm
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(27.4700 mm, 116.7100 mm): Rectangle of P3 on B.Mask
+    @(41.3500 mm, 115.4250 mm): Track [VCC] on B.Cu, length 7.5307 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(27.4800 mm, 116.7100 mm): Rectangle of P3 on F.Mask
+    @(37.7000 mm, 119.1000 mm): Track [GND] on F.Cu, length 2.4042 mm
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(27.4700 mm, 116.7100 mm): Rectangle of P3 on B.Mask
+    @(41.3500 mm, 115.4250 mm): Track [VCC] on B.Cu, length 7.5307 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(27.4800 mm, 116.7100 mm): Rectangle of P3 on F.Mask
+    @(37.7000 mm, 119.1000 mm): Track [GND] on F.Cu, length 2.4042 mm
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(27.4700 mm, 116.7100 mm): Rectangle of P3 on B.Mask
+    @(41.3500 mm, 115.4250 mm): Track [VCC] on B.Cu, length 7.5307 mm
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(27.4700 mm, 116.7100 mm): Rectangle of P3 on B.Mask
+    @(41.3500 mm, 115.4250 mm): Track [VCC] on B.Cu, length 7.5307 mm
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(27.4700 mm, 116.7100 mm): Rectangle of P3 on B.Mask
+    @(41.3500 mm, 115.4250 mm): Track [VCC] on B.Cu, length 7.5307 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(27.4800 mm, 116.7100 mm): Rectangle of P3 on F.Mask
+    @(37.7000 mm, 119.1000 mm): Track [GND] on F.Cu, length 2.4042 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(27.4800 mm, 116.7100 mm): Rectangle of P3 on F.Mask
+    @(37.7000 mm, 119.1000 mm): Track [GND] on F.Cu, length 2.4042 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(27.4800 mm, 116.7100 mm): Rectangle of P3 on F.Mask
+    @(37.7000 mm, 119.1000 mm): Track [GND] on F.Cu, length 2.4042 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(27.4800 mm, 116.7100 mm): Rectangle of P3 on F.Mask
+    @(37.7000 mm, 119.1000 mm): Track [GND] on F.Cu, length 2.4042 mm
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(27.4700 mm, 116.7100 mm): Rectangle of P3 on B.Mask
+    @(41.3500 mm, 115.4250 mm): Track [VCC] on B.Cu, length 7.5307 mm
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(138.2500 mm, 179.2000 mm): Reference field of C4
+    @(136.2300 mm, 175.8300 mm): Rectangle of C3 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(136.2300 mm, 179.9800 mm): Rectangle of C4 on F.Silkscreen
+    @(138.2500 mm, 183.3500 mm): Reference field of C5
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(241.0076 mm, 196.3767 mm): Reference field of R55
+    @(241.0076 mm, 196.3767 mm): Reference field of R58
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(241.0076 mm, 196.3767 mm): Reference field of R59
+    @(241.0076 mm, 196.3767 mm): Reference field of R58
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(241.0076 mm, 196.3767 mm): Reference field of R59
+    @(241.0076 mm, 196.3767 mm): Reference field of R55
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(241.0076 mm, 218.6267 mm): Reference field of R63
+    @(241.0076 mm, 218.6267 mm): Reference field of R67
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(241.0076 mm, 218.6267 mm): Reference field of R68
+    @(241.0076 mm, 218.6267 mm): Reference field of R63
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(241.0076 mm, 218.6267 mm): Reference field of R66
+    @(241.0076 mm, 218.6267 mm): Reference field of R63
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(241.0076 mm, 218.6267 mm): Reference field of R68
+    @(241.0076 mm, 218.6267 mm): Reference field of R67
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(241.0076 mm, 218.6267 mm): Reference field of R66
+    @(241.0076 mm, 218.6267 mm): Reference field of R67
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(241.0076 mm, 218.6267 mm): Reference field of R66
+    @(241.0076 mm, 218.6267 mm): Reference field of R68
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(227.0000 mm, 80.2500 mm): Reference field of G***
+    @(228.1722 mm, 78.6978 mm): Polygon of G*** on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(223.0750 mm, 77.2633 mm): Polygon of G*** on F.Silkscreen
+    @(227.0000 mm, 80.2500 mm): Reference field of G***
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(227.0000 mm, 80.2500 mm): Reference field of G***
+    @(230.3738 mm, 78.7371 mm): Polygon of G*** on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(263.8700 mm, 105.2100 mm): Segment of R48 on F.Silkscreen
+    @(264.1800 mm, 103.2900 mm): Reference field of R49
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(267.3300 mm, 103.2900 mm): Reference field of R50
+    @(267.0200 mm, 105.2100 mm): Segment of R49 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(261.0300 mm, 103.2900 mm): Reference field of R48
+    @(260.7200 mm, 105.2100 mm): Segment of R47 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(275.6500 mm, 96.1100 mm): Reference field of R36
+    @(273.6600 mm, 95.7600 mm): Segment of U27 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(273.6600 mm, 95.7600 mm): Segment of U27 on F.Silkscreen
+    @(280.7500 mm, 96.1100 mm): Reference field of R33
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(278.2500 mm, 96.1900 mm): Reference field of R35
+    @(273.6600 mm, 95.7600 mm): Segment of U27 on F.Silkscreen
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** End of Report **
